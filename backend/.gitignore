@@ -1,0 +1,13 @@
+# Ejecutable de PocketBase (se descarga aparte, ver README)
+pocketbase
+pocketbase.exe
+
+# pb_data/ SÍ se incluye (datos de prueba cargados). Solo se excluye lo temporal:
+pb_data/*.db-shm
+pb_data/*.db-wal
+pb_data/auxiliary.db*
+pb_data/backups/
+pb_data/storage/.tmp*
+
+# Copia de datos para las pruebas automáticas
+pb_data_pruebas/
